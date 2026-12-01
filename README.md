@@ -4,7 +4,7 @@
 *Idempotentti Ansible-projekti, joka pystyttää Debian-palvelimelle Caddy-web-palvelimen,
 *UFW-palomuurin ja keskeiset kehitystyökalut yhdellä komennolla.
 
-Kuva lopputuloksesta 
+!Kuva lopputuloksesta 
 screenshot.png
 
 * **Tekijät:** Tuomas Saharinen ja Aleksi Siltakoski
