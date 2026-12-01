@@ -1,0 +1,9 @@
+
+---
+- name: Provision web server, firewall, and dev tools
+  hosts: local
+  become: true
+  roles:
+    - devtools
+    - firewall
+    - caddy

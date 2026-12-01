@@ -1,0 +1,22 @@
+---
+- name: Install UFW firewall
+  ansible.builtin.apt:
+    name: ufw
+    state: present
+
+- name: Allow SSH (port 22)
+  community.general.ufw:
+    rule: allow
+    port: '22'
+    proto: tcp
+
+- name: Allow HTTP (port 80)
+  community.general.ufw:
+    rule: allow
+    port: '80'
+    proto: tcp
+
+- name: Enable UFW with default deny incoming policy
+  community.general.ufw:
+    state: enabled
+    policy: deny

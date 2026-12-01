@@ -1,0 +1,11 @@
+---
+- name: Install essential development and admin tools
+  ansible.builtin.apt:
+    name:
+      - git
+      - micro
+      - curl
+      - htop
+    state: present
+    update_cache: true
+    cache_valid_time: 3600

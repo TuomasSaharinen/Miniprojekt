@@ -1,0 +1,30 @@
+---
+- name: Install Caddy web server
+  ansible.builtin.apt:
+    name: caddy
+    state: present
+
+- name: Ensure web root directory exists
+  ansible.builtin.file:
+    path: /var/www/html
+    state: directory
+    mode: '0755'
+
+- name: Deploy status index.html from template
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: /var/www/html/index.html
+    mode: '0644'
+
+- name: Deploy Caddyfile configuration
+  ansible.builtin.template:
+    src: Caddyfile.j2
+    dest: /etc/caddy/Caddyfile
+    mode: '0644'
+  notify: Reload caddy
+
+- name: Ensure Caddy service is started and enabled
+  ansible.builtin.service:
+    name: caddy
+    state: started
+    enabled: true

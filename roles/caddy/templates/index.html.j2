@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebDev Provisioner</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 650px; margin: 4rem auto; padding: 0 1rem; background: #0f172a; color: #f8fafc; }
+    .card { background: #1e293b; padding: 2rem; border-radius: 12px; border: 1px solid #334155; }
+    h1 { color: #38bdf8; margin-top: 0; }
+    .badge { display: inline-block; background: #16a34a; color: white; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Provisioned with Ansible</span>
+    <h1>WebDev Server Ready</h1>
+    <p><strong>Host:</strong> {{ ansible_hostname }}</p>
+    <p><strong>OS:</strong> {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
+    <p>Caddy web server, UFW firewall (ports 22 &amp; 80), and developer tools are configured and running.</p>
+  </div>
+</body>
+</html>
