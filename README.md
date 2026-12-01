@@ -27,6 +27,7 @@ ansible-playbook -i inventory.ini site.yml -K
 ## Lopputuloksen tarkistus
 
 Avaa selaimessa "http://localhost"
+
 Varmista että palomuuri on päällä ja sallii portit 80 ja 22
 "sudo ufw status"
 
