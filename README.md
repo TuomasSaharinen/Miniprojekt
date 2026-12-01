@@ -22,7 +22,7 @@ sudo apt-get update && sudo apt-get install -y git ansible
 git clone https://github.com/TuomasSaharinen/Miniprojekt.git
 cd Miniprojekt
 ansible-playbook -i inventory.ini site.yml -K
-
+```
 
 ## Lopputuloksen tarkistus
 
@@ -30,3 +30,7 @@ Avaa selaimessa "http://localhost"
 Varmista että palomuuri on päällä ja sallii portit 80 ja 22
 "sudo ufw status"
 
+## Lähteet
+[Ansible Documentation - Roles](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)
+[Caddy Documentation - File Server](https://caddyserver.com/docs/caddyfile/directives/file_server)
+[Debian Wiki - UFW](https://wiki.debian.org/Uncomplicated%20Firewall%20(ufw)?pow_referer=https%3A%2F%2F.com%2F)
