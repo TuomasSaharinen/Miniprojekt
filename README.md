@@ -1,4 +1,4 @@
-# WebDev Provisioner (Miniprojekt)
+# (Miniprojekt)
 
 Idempotentti Ansible-projekti, joka pystyttää Debian-palvelimelle Caddy-web-palvelimen,
 UFW-palomuurin ja keskeiset kehitystyökalut yhdellä komennolla.
