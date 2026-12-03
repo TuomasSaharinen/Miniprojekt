@@ -13,7 +13,7 @@ UFW-palomuurin ja keskeiset kehitystyökalut yhdellä komennolla.
 ## Rakenne
 
 Jaettu kolmeen rooliin selkeyden vuoksi.
-`devtools` asentaa perustyökalut (git, micro, curl ja htop).
+`devtools` asentaa perustyökalut (git, micro, curl).
 `firewall` aktivoi UFW-palomuurin ja sallii vain SSH-portin 22 ja HTTP-portin 80.
 `caddy` asentaa Caddy-web-palvelimen ja luo statussivun.
 
