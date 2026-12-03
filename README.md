@@ -24,7 +24,7 @@ kloonaa varasto ja aja playbook seuraavilla komennoilla:
 
 ```bash
 sudo apt-get update && sudo apt-get install -y git ansible
-git clone [https://github.com/TuomasSaharinen/Miniprojekt.git](https://github.com/TuomasSaharinen/Miniprojekt.git)
+git clone https://github.com/TuomasSaharinen/Miniprojekt.git
 cd Miniprojekt
 ansible-playbook -i inventory.ini site.yml -K
 ```
