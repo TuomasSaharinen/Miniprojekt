@@ -36,6 +36,13 @@ Avaa selaimessa `http://localhost`
 Varmista, että palomuuri on päällä ja sallii portit 80 ja 22:
 `sudo ufw status`
 
+
+## Demo
+
+[Katso demo-video YouTubessa](https://youtu.be/JGaLyO3Kow8)
+
+
+
 ## Lähteet
 - [Ansible Documentation - Roles](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)
 - [Caddy Documentation - File Server](https://caddyserver.com/docs/caddyfile/directives/file_server)
